@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Model and data artifacts
+models/
+data/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Local logs
+logs/
+*.log
